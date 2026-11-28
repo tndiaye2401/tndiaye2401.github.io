@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vision Arc liens</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE carte de visite de créateur, calme et franche
+   IDEA la charte de la chaîne : rubans bleu ciel et blancs sur fond noir
+   PICTURE la bannière YouTube en tête, la photo de profil posée dessus
+   COLOUR noir #000, blanc, bleu Vision Arc #7ab4cf (un seul univers, clair ou sombre)
+   TYPE Archivo 900 + Archivo
+   LAYOUT une colonne de 520px : bannière, nom, bio, étages-liens, pied */
+:root{color-scheme:dark;--bg:#000;--ink:#fff;--blue:#7ab4cf;--card:#111;--mute:#b9c6cc}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+.top{max-width:720px;margin:0 auto}
+.banner{width:100%;aspect-ratio:16/7;object-fit:cover}
+.wrap{max-width:520px;margin:0 auto;padding:0 max(16px,5vw) 40px}
+.id{display:flex;flex-direction:column;align-items:flex-start;gap:14px;margin-top:-52px;position:relative}
+.pp{flex:none;width:96px;height:96px;border-radius:50%;border:4px solid var(--bg);outline:2px solid var(--blue)}
+h1{font-weight:900;font-size:clamp(34px,9vw,44px);line-height:1.1;letter-spacing:-.02em;margin:0}
+.bio{margin:14px 0 22px;color:var(--mute);font-size:17px}
+.floors{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.floors a{display:grid;grid-template-columns:44px minmax(0,1fr) 20px;align-items:center;gap:14px;min-height:64px;padding:10px 16px;background:var(--card);color:var(--ink);text-decoration:none;border:2px solid #fff;border-radius:999px;transition:transform .15s,box-shadow .15s}
+.floors a:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--blue)}
+.floors a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.floors a:active{transform:none;box-shadow:none}
+.ic{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;background:#fff;color:#000}
+.ic svg{width:22px;height:22px;fill:currentColor}
+.t{font-weight:700;font-size:17px;line-height:1.25}
+.s{display:block;font-size:14px;color:var(--mute);font-weight:500}
+.ar{font-weight:900;font-size:18px}
+.main a{background:var(--blue);border-color:var(--blue);color:#000}
+.main .ic{background:#000;color:var(--blue)}
+.main .s{color:#0b2733}
+.main a:hover{box-shadow:4px 4px 0 #fff}
+h2{font-size:18px;font-weight:900;margin:28px 0 10px;letter-spacing:-.01em}
+.vid a{border-radius:14px}
+.lock{position:relative;display:block;width:100%;min-height:96px;padding:18px 16px;border:2px solid var(--blue);border-radius:14px;background:var(--card);color:var(--ink);font:inherit;text-align:left;cursor:pointer;overflow:hidden}
+.lock:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.blur{display:block;filter:blur(7px);opacity:.75;user-select:none}
+.bt{display:block;font-weight:900;font-size:18px}
+.bs{display:block;color:var(--mute);font-size:15px}
+.pad{position:absolute;inset:0;display:grid;place-items:center}
+.pad svg{width:46px;height:54px;filter:drop-shadow(0 4px 10px #000)}
+.shk{transform-origin:35px 24px;transition:transform .25s}
+.lock:hover .shk{transform:translateY(-3px)}
+.lock.try .pad svg{animation:shake .5s}
+.lock.try .shk{transform:translateY(-6px) rotate(-14deg)}
+@keyframes shake{0%,100%{transform:none}20%{transform:rotate(-12deg)}40%{transform:rotate(10deg)}60%{transform:rotate(-7deg)}80%{transform:rotate(4deg)}}
+.msg{min-height:24px;margin:10px 2px 0;color:var(--blue);font-weight:700;font-size:15px}
+.msg a{color:#fff}
+footer{text-align:center;color:var(--mute);font-size:14px;padding:16px;border-top:6px solid var(--blue)}
+@media(prefers-reduced-motion:reduce){.floors a,.shk{transition:none}.lock.try .pad svg{animation:none}}
+</style>
+</head>
+<body>
+<div class="top"><img class="banner" src="banner.jpg" alt=""></div>
+
+<div class="wrap">
+  <div class="id">
+    <img class="pp" src="pp.jpg" alt="Logo Vision Arc">
+    <h1>Vision Arc</h1>
+  </div>
+  <p class="bio">J'aime l'architecture, alors je fais des vidéos dessus.</p>
+
+  <ul class="floors">
+    <li class="main"><a href="https://www.youtube.com/@visionarc1" target="_blank" rel="noopener">
+      <span class="ic"><svg viewBox="0 0 24 24"><path d="M9 7.5v9l7.5-4.5z"/></svg></span>
+      <span><span class="t">La chaîne YouTube</span><span class="s">Les vidéos longues</span></span><span class="ar">↗</span></a></li>
+    <li><a href="https://www.tiktok.com/@visionarc1" target="_blank" rel="noopener">
+      <span class="ic"><svg viewBox="0 0 24 24"><path d="M14 3h3a4 4 0 0 0 4 4v3a7 7 0 0 1-4-1.3V15a6 6 0 1 1-6-6v3a3 3 0 1 0 3 3z"/></svg></span>
+      <span><span class="t">TikTok</span><span class="s">Les formats courts</span></span><span class="ar">↗</span></a></li>
+    <li><a href="https://www.instagram.com/visionarc_yt" target="_blank" rel="noopener">
+      <span class="ic"><svg viewBox="0 0 24 24"><path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm0 2a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm5 3.5a3.5 3.5 0 1 1 0 7 3.5 3.5 0 0 1 0-7zm0 2a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zM17.3 5.8a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg></span>
+      <span><span class="t">Instagram</span><span class="s">L'architecture en moins d'une minute</span></span><span class="ar">↗</span></a></li>
+  </ul>
+
+  <h2>À voir en premier</h2>
+  <ul class="floors vid">
+    <li><a href="https://youtu.be/ihI5E0ECfMs" target="_blank" rel="noopener">
+      <span class="ic"><svg viewBox="0 0 24 24"><path d="M4 20V9l5-4 5 4v11zm11 0V4h5v16z"/></svg></span>
+      <span><span class="t">Le plan à 1 milliard qui a sauvé le 13e</span><span class="s">Paris Rive Gauche, du quartier industriel au quartier d'aujourd'hui</span></span><span class="ar">↗</span></a></li>
+    <li><a href="https://youtu.be/Z30vgdOHZZw" target="_blank" rel="noopener">
+      <span class="ic"><svg viewBox="0 0 24 24"><path d="M3 20v-9l9-7 9 7v9h-6v-6H9v6z"/></svg></span>
+      <span><span class="t">Pourquoi les maisons modernes sont moches ?</span><span class="s">La première vidéo de la chaîne</span></span><span class="ar">↗</span></a></li>
+  </ul>
+  <h2>Prochaine vidéo</h2>
+  <button class="lock" id="lock" type="button" aria-label="Prochaine vidéo verrouillée">
+    <span class="blur" aria-hidden="true">
+      <span class="bt">Le plan secret qui a changé toute une ville</span>
+      <span class="bs">Une histoire d'architecture que personne ne raconte jamais</span>
+    </span>
+    <span class="pad" aria-hidden="true">
+      <svg viewBox="0 0 48 56"><path class="shk" d="M13 24V16a11 11 0 0 1 22 0v8" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/><rect x="5" y="23" width="38" height="30" rx="7" fill="#7ab4cf"/><circle cx="24" cy="36" r="4.5" fill="#000"/><rect x="21.8" y="38" width="4.4" height="8" rx="2" fill="#000"/></svg>
+    </span>
+  </button>
+  <p class="msg" id="msg" aria-live="polite"></p>
+</div>
+
+<footer>Vision Arc · architecture et urbanisme</footer>
+<script>
+{
+const b=document.getElementById('lock'),m=document.getElementById('msg');
+const lines=['Pas encore… Ça arrive très vite.','Toujours fermé. Bien essayé !','Le seul moyen de la voir en premier :'];
+let n=0;
+b.addEventListener('click',()=>{
+  b.classList.remove('try');void b.offsetWidth;b.classList.add('try');
+  const t=lines[Math.min(n,lines.length-1)];n++;
+  m.textContent=t;
+  if(n>=lines.length){const a=document.createElement('a');a.href='https://www.youtube.com/@visionarc1?sub_confirmation=1';a.target='_blank';a.rel='noopener';a.textContent=' t\u2019abonner à la chaîne ↗';m.append(a)}
+  setTimeout(()=>b.classList.remove('try'),900);
+});
+}
+</script>
+</body>
+</html>
